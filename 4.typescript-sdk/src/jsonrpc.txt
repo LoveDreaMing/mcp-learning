@@ -1,0 +1,5 @@
+{"jsonrpc":"2.0","id":2,"method":"tools/list"}
+
+{"jsonrpc":"2.0","id":3,"method":"tools/call","params":{"name":"sum","arguments":{"a":1,"b":2}}}
+
+{"jsonrpc":"2.0","id":4,"method":"tools/call","params":{"name":"createFile","arguments":{"filename":"./test.txt","content":"Hello World!"}}}
