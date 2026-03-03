@@ -1,0 +1,71 @@
+{
+  "id": "", // 漏洞的全局唯一 ID
+  "summary": "", // 漏洞摘要
+  "details": "", // 漏洞的详细描述
+  "aliases": [], // 该漏洞的其他编号，显示 CVE，和其他扫描器 / 平台对齐
+  "modified": "", // 漏洞信息最后一次被更新的时间
+  "published": "", // 漏洞首次公开时间
+  // 平台增强信息
+  "database_specific": {
+    "github_reviewed": true, // 是否经过 GitHub 官方人工审核
+    "severity": "", // GitHub 给出的严重级别（HIGH / MODERATE 等）
+    "github_reviewed_at": "", // GitHub 审核时间
+    "nvd_published_at": "", // NVD 首次发布时间
+    "cwe_ids": [] // CWE 分类（漏洞类型）
+  },
+  // 证据 & 外链
+  "references": [
+    {
+      /**
+       * ADVISORY：官方漏洞公告（最权威）
+       * WEB：普通网页说明
+       * REPORT：issue / bug report
+       * FIX：修复提交
+       * PACKAGE：包主页
+       * ARTICLE：技术分析文章
+       * EVIDENCE：利用证据
+       */
+      "type": "",
+      "url": "" // 参考链接
+    }
+  ],
+  "affected": [
+    {
+      // 漏洞影响的包，一个漏洞可能影响多个包
+      "package": {
+        "name": "", // 包名
+        "ecosystem": "", // 包管理器，npm / RubyGems / Maven / PyPI等
+        "purl": "" // Package URL 标准
+      },
+      // 版本影响范围
+      "ranges": [
+        {
+          "type": "", // 使用该包管理器的版本语义：npm ⇒ semver、Go ⇒ module version
+          "events": [
+            {
+              "introduced": "0" // 从哪个版本开始有问题
+            },
+            {
+              "fixed": "4.17.21" // 在哪个版本修复
+            },
+            {
+              "last_affected": "4.17.20" // 最后一个受影响版本
+            }
+          ]
+        }
+      ],
+      "versions": [], // 明确列出所有受影响版本，只在某些 ecosystem 出现，通常用于 Ruby / Python，npm 很少用这个
+      "database_specific": {
+        "source": ""
+      }
+    }
+  ],
+  "schema_version": "1.7.3", // OSV 数据结构版本
+  // CVSS，评分体系核心
+  "severity": [
+    {
+      "type": "CVSS_V3",
+      "score": "CVSS:3.1/AV:N/AC:L/PR:H/UI:N/S:U/C:H/I:H/A:H"
+    }
+  ]
+}
